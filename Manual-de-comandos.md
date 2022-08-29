@@ -42,7 +42,7 @@ Responde con una lista de comandos de texto disponibles. Esto no incluye los com
 - *Exclusivo para moderadores: NO*
 - *Solo en canal del bot: NO*
 
-Responde con una frase aleatoria de Fernando Almeida. Requiere que el programa `fortunes-es` esté instalado en la máquina en la que corre el bot.
+Responde con una frase aleatoria de Fernando Almeida.
 
 # `!hola`
 

@@ -1,0 +1,3 @@
+# Acerca de ChurrascoBot
+
+ChurrascoBot el bot de Twitch hermano de [BolasBot](https://github.com/asazas/BolasBot-2.0). Su funcionalidad principal es la de proporcionar una interfaz para definir comandos de texto que se puedan ejecutar en el chat de Twitch, tanto propios de un canal como compartidos por todos los canales que usan el bot. También proporciona funcionalidades extra como la creación de clips.
